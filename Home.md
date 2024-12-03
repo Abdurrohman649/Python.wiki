@@ -1,4 +1,5 @@
 # Сегодня мы создадим игру змейка:
+`
 import pygame
 import time
 import random
@@ -252,6 +253,6 @@ while True:
                 gameLoop()
             elif event.key == pygame.K_q:
                 pygame.quit()
-                quit()
+                quit()`
 
 Вот и у нас игра скопируйте и вставьте сделано с питон.
